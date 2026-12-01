@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Support | Travoperk</title>
+  <meta
+    name="description"
+    content="Contact Travoperk for custom holiday quotes, itinerary changes, or 24/7 travel support."
+  />
+  <link rel="canonical" href="https://travoperk.com/contact.html" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/images/logo.png" alt="Travoperk logo" width="44" height="44" />
+        <span>Travoperk</span>
+      </a>
+
+      <nav class="nav-links" data-nav-links aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="packages.html?ThemeName=Hill-Station-Holiday">Hill Stations</a>
+        <a href="packages.html?ThemeName=Beach-Holiday">Beaches</a>
+        <a href="packages.html?ThemeName=Heritage-Holiday">Heritage</a>
+        <a href="packages.html?ThemeName=Adventure-Holiday">Adventure</a>
+        <a href="packages.html">All Packages</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="btn btn-accent btn-sm"
+          data-enquire-btn
+          data-package-title="Custom Holiday Package"
+        >
+          Plan My Trip
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          data-menu-toggle
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact Travoperk</h1>
+      <p>Have a destination in mind? Talk to our travel specialists or send us your trip details.</p>
+    </div>
+  </section>
+
+  <main class="container detail-layout">
+    <div class="detail-card">
+      <h2>Send Us an Enquiry</h2>
+      <form id="contact-page-form" class="enquiry-form">
+        <div class="enquiry-form-row">
+          <div class="field">
+            <label for="contact-name">Full Name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Your name" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="contact-phone">Phone / WhatsApp</label>
+            <input id="contact-phone" name="phone" type="tel" placeholder="+91 98765 43210" required autocomplete="tel" />
+          </div>
+        </div>
+        <div class="enquiry-form-row">
+          <div class="field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="contact-destination">Destination / Theme</label>
+            <input id="contact-destination" name="destination" type="text" placeholder="e.g. Kashmir, Manali, Goa" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="contact-message">Trip Details</label>
+          <textarea id="contact-message" name="notes" rows="4" placeholder="Number of travelers, travel dates, budget, and preferences..." required></textarea>
+        </div>
+        <div id="contact-page-status" class="form-status" role="status" aria-live="polite"></div>
+        <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+      </form>
+    </div>
+
+    <aside class="sticky-booking-card">
+      <h2 style="margin: 0 0 12px; font-size: 1.2rem;">24/7 Support Desk</h2>
+      <p style="color: var(--text-muted); font-size: 0.94rem; margin: 0 0 16px;">
+        Prefer speaking directly? Reach our holiday desk anytime:
+      </p>
+      <ul style="list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 10px; font-size: 0.95rem;">
+        <li><strong>Phone:</strong> <a href="tel:+919220363536">+91-9220363536</a></li>
+        <li><strong>Email:</strong> <a href="mailto:support@travoperk.com">support@travoperk.com</a></li>
+        <li><strong>Website:</strong> <a href="https://travoperk.com">travoperk.com</a></li>
+      </ul>
+      <a
+        class="btn btn-accent"
+        style="width: 100%;"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://wa.me/919220363536?text=Hi%20Travoperk!%20I%20would%20like%20help%20planning%20a%20holiday%20package."
+      >
+        Chat on WhatsApp
+      </a>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Travoperk (travoperk.com). All rights reserved.</span>
+        <span><a href="tel:+919220363536">+91-9220363536</a> • <a href="mailto:support@travoperk.com">support@travoperk.com</a> • <a href="sitemap.xml">Sitemap</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="enquiry-dialog" class="enquiry-dialog" closedby="any" aria-labelledby="enquiry-dialog-title">
+    <div class="dialog-header">
+      <h2 id="enquiry-dialog-title">Request a Custom Quote</h2>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Close enquiry modal">&times;</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <form id="enquiry-form" class="enquiry-form">
+        <div class="field">
+          <label for="enquiry-package">Selected Package</label>
+          <input id="enquiry-package" name="package" type="text" required readonly />
+        </div>
+        <div class="enquiry-form-row">
+          <div class="field">
+            <label for="enquiry-name">Full Name</label>
+            <input id="enquiry-name" name="name" type="text" placeholder="Your name" required autocomplete="name" />
+          </div>
+          <div class="field">
+            <label for="enquiry-phone">Phone / WhatsApp</label>
+            <input id="enquiry-phone" name="phone" type="tel" placeholder="+91 98765 43210" required autocomplete="tel" />
+          </div>
+        </div>
+        <div class="enquiry-form-row">
+          <div class="field">
+            <label for="enquiry-email">Email</label>
+            <input id="enquiry-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="enquiry-travelers">Travelers</label>
+            <input id="enquiry-travelers" name="travelers" type="number" min="1" max="50" value="2" required />
+          </div>
+        </div>
+        <div class="enquiry-form-row">
+          <div class="field">
+            <label for="enquiry-date">Preferred Travel Date</label>
+            <input id="enquiry-date" name="travelDate" type="date" />
+          </div>
+          <div class="field">
+            <label for="enquiry-city">Departure City</label>
+            <input id="enquiry-city" name="departureCity" type="text" placeholder="e.g. Delhi / Bengaluru" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="enquiry-notes">Customization Notes (Optional)</label>
+          <textarea id="enquiry-notes" name="notes" rows="3" placeholder="Hotel preference, flight inclusion, special occasion..."></textarea>
+        </div>
+        <div id="enquiry-status" class="form-status" role="status" aria-live="polite"></div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="submit" class="btn btn-primary" style="flex: 1;">Send Enquiry</button>
+          <a id="enquiry-whatsapp" class="btn btn-outline" href="#" target="_blank" rel="noopener noreferrer">
+            WhatsApp Instead
+          </a>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="data/packages.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
