@@ -4,7 +4,7 @@
   // Replace with your Formspree endpoint (e.g. "https://formspree.io/f/yourFormId")
   // or Web3Forms endpoint to receive real email leads on GitHub Pages.
   const FORMSPREE_ENDPOINT = "";
-  const WHATSAPP_NUMBER = "919220363536";
+  const WHATSAPP_NUMBER = "918800858300";
 
   const packages = window.TRAVOPERK_PACKAGES || [];
 
@@ -496,7 +496,7 @@
       } catch (err) {
         if (statusBox) {
           statusBox.className = "form-status show error";
-          statusBox.textContent = "Could not send right now. Call +91-9220363536 or email support@travoperk.com.";
+          statusBox.textContent = "Could not send right now. Call +91-8800858300 or email support@travoperk.com.";
         }
       } finally {
         if (submitBtn) submitBtn.disabled = false;
